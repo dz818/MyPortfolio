@@ -2,6 +2,7 @@
 #include <iomanip>
 #include <fstream>
 #include <random>
+#include <cstring>
 using namespace std;
 
 const int NAME_LEN = 30, SYMB_LEN = 4, COMP_NUM = 10;
