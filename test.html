@@ -13,5 +13,16 @@
 
   <h2>My Projects</h2>
   <p>Check out my programming projects.</p>
+
+  <script>
+  fetch("Stock Simulator/Stock_Simulator.cc").then(
+    response => response.text()
+  ).then(
+    code => {
+    document.getElementById("cpp-code").textContent = code;
+    }
+  );
+  </script>
+  
 </body>
 </html>
