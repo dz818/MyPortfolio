@@ -15,13 +15,20 @@
   <p>Check out my programming projects.</p>
 
   <script>
-  fetch("Stock Simulator/Stock_Simulator.cc").then(
-    response => response.text()
-  ).then(
-    code => {
-    document.getElementById("cpp-code").textContent = code;
-    }
-  );
+  fetch("Stock Simulator/Stock_Simulator.cc")
+    .then(response => {
+      if (!response.ok) {
+        throw new Error("Could not load C++ file");
+      }
+      return response.text();
+    })
+    .then(code => {
+      document.getElementById("cpp-code").textContent = code;
+    })
+    .catch(error => {
+      document.getElementById("cpp-code").textContent =
+        error.message;
+    });
   </script>
   
 </body>
